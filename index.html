@@ -108,6 +108,57 @@ input,textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1px soli
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mu);font-size:14.5px}
 footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
 @media(prefers-reduced-motion:reduce){.bgcode{animation:none}html{scroll-behavior:auto}.card{transition:none}}
+/* ===== Mobile polish ===== */
+@media(max-width:700px){
+  body{overflow-x:hidden}
+  .w{padding:0 18px}
+  section{padding:56px 0}
+  h2,.sub{text-align:center;margin-left:auto;margin-right:auto}
+  .sub{font-size:15px}
+
+  /* Hero: centered, photo on top */
+  #home{min-height:auto;padding:96px 0 48px;text-align:center}
+  .hero{gap:26px}
+  .photo{order:-1;margin:0 auto;max-width:210px;aspect-ratio:1;border-radius:50%}
+  .hero p{margin-left:auto;margin-right:auto}
+  .chips,.row{justify-content:center}
+  .row .btn{flex:1 1 100%;justify-content:center}
+  .bgcode{font-size:10px}
+
+  /* Cards and sections */
+  .card{padding:18px;overflow-wrap:anywhere}
+  .big{padding:20px;border-radius:16px}
+  #about .g > div:first-child{text-align:left}
+  #about .g[style*="1fr 1fr"] .card,
+  .g3 .card,#skills .card{text-align:center}
+  .sk{justify-content:center}
+  .arch{grid-template-columns:1fr}
+  .arch div{text-align:center}
+  .shots{grid-template-columns:1fr}
+
+  /* Flow diagrams: stack with down arrows */
+  .flow{gap:20px}
+  .flow div{flex:1 1 100%}
+  .flow div:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-20px;transform:translateX(-50%)}
+
+  /* Timeline */
+  .tl{margin-left:4px;padding-left:20px}
+  .tl .it::before{left:-28px}
+  .badge{display:block;width:fit-content;margin:6px 0 0}
+  ul.ck{padding-left:16px}
+
+  /* Contact and footer */
+  #ci{text-align:center}
+  form .btn{justify-self:stretch;justify-content:center}
+  footer .w{flex-direction:column;text-align:center;justify-content:center}
+
+  /* Menu */
+  .links .btn{justify-content:center;margin-top:8px}
+}
+@media(max-width:380px){
+  .hero h1{font-size:36px}
+  .photo{max-width:180px}
+}
 </style>
 </head>
 <body>
