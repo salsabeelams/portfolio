@@ -66,39 +66,10 @@ ul.ck{margin:10px 0 0;padding-left:18px;color:var(--mu);font-size:15px}ul.ck li{
 @media(max-width:700px){.flow div:not(:last-child)::after{content:none}}
 .arch{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin:14px 0 4px}
 .arch div{padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:14px}.arch b{display:block;color:var(--b)}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:20px}
-.shots{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-  gap:18px;
-  margin-top:24px;
-}
-
-.shots .shot{
-  border:1px solid var(--line);
-  border-radius:14px;
-  overflow:hidden;
-  background:var(--card);
-  padding:0;
-  display:block;
-  aspect-ratio:auto;
-}
-
-.shots .shot img{
-  width:100%;
-  height:190px;
-  object-fit:cover;
-  display:block;
-}
-
-.shots .shot p{
-  padding:12px;
-  margin:0;
-  color:var(--tx);
-  font-size:14px;
-  font-weight:700;
-}
-.shots div{aspect-ratio:16/10;border:1px dashed rgba(255,255,255,.22);border-radius:12px;display:grid;place-items:center;color:var(--mu);font-size:13px;text-align:center;padding:8px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:24px}
+.shots .shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.shots .shot img{width:100%;height:190px;object-fit:cover;display:block}
+.shots .shot p{padding:12px;margin:0;color:var(--tx);font-size:14px;font-weight:700}
 .big{padding:34px;border-radius:20px;border:1px solid rgba(139,92,246,.45);background:linear-gradient(150deg,rgba(139,92,246,.14),rgba(56,189,248,.05))}
 form{display:grid;gap:14px}
 label{font-size:14px;font-weight:700;display:grid;gap:6px}
@@ -107,16 +78,35 @@ input,textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1px soli
 #fs{font-size:14.5px;min-height:1.4em}
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mu);font-size:14.5px}
 footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
-@media(prefers-reduced-motion:reduce){.bgcode{animation:none}html{scroll-behavior:auto}.card{transition:none}}
-/* ===== Mobile polish ===== */
+@media(prefers-reduced-motion:reduce){.bgcode{animation:none}html{scroll-behavior:auto}}
+/* ===== Mobile polish v2 ===== */
+.burger{place-items:center;align-content:center;gap:5px;width:44px;height:44px;padding:0}
+.burger span{display:block;width:20px;height:2px;background:var(--tx);border-radius:2px;transition:transform .25s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.links a.on:not(.btn){color:var(--tx)}
+#pg{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--p),var(--b));z-index:30}
+#up{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(18,24,53,.92);color:var(--tx);font-size:18px;z-index:25;opacity:0;pointer-events:none;transition:opacity .25s;cursor:pointer}
+#up.show{opacity:1;pointer-events:auto}
+.acc{margin-top:10px;border:1px solid var(--line);border-radius:12px}
+.acc summary{cursor:pointer;padding:12px;font-weight:700;color:var(--b);list-style:none;text-align:center}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:" +"}
+.acc[open] summary::after{content:" −"}
+.acc ul{margin:0;padding:0 16px 14px;list-style:none;text-align:center}
+@media(hover:none){.card:active,.chip:active,.sk span:active{transform:scale(.97);border-color:var(--p)}.btn:active{transform:scale(.97)}}
+@media(max-width:900px){.burger{display:grid}}
 @media(max-width:700px){
   body{overflow-x:hidden}
-  .w{padding:0 18px}
+  .w{padding:0 20px}
   section{padding:56px 0}
-  h2,.sub{text-align:center;margin-left:auto;margin-right:auto}
+  h2,.sub,p,h3,label,.meta{text-align:center}
+  h2,.sub{margin-left:auto;margin-right:auto}
   .sub{font-size:15px}
-
-  /* Hero: centered, photo on top */
+  .links{text-align:center;align-items:stretch}
+  .links a{padding:13px 0;border-bottom:1px solid var(--line)}
+  .links .btn{justify-content:center;margin-top:12px;border-bottom:0}
   #home{min-height:auto;padding:96px 0 48px;text-align:center}
   .hero{gap:26px}
   .photo{order:-1;margin:0 auto;max-width:210px;aspect-ratio:1;border-radius:50%}
@@ -124,47 +114,112 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;ali
   .chips,.row{justify-content:center}
   .row .btn{flex:1 1 100%;justify-content:center}
   .bgcode{font-size:10px}
-
-  /* Cards and sections */
+  .card,.big,.arch div,.flow div,.tl .it,#ci{text-align:center}
   .card{padding:18px;overflow-wrap:anywhere}
-  .big{padding:20px;border-radius:16px}
-  #about .g > div:first-child{text-align:left}
-  #about .g[style*="1fr 1fr"] .card,
-  .g3 .card,#skills .card{text-align:center}
+  .big{padding:22px 18px;border-radius:16px}
   .sk{justify-content:center}
-  .arch{grid-template-columns:1fr}
-  .arch div{text-align:center}
-  .shots{grid-template-columns:1fr}
-
-  /* Flow diagrams: stack with down arrows */
-  .flow{gap:20px}
+  .arch,.shots{grid-template-columns:1fr}
+  #about .g[style*="1fr 1fr"]{grid-template-columns:1fr 1fr}
+  .flow{gap:22px}
   .flow div{flex:1 1 100%}
-  .flow div:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-20px;transform:translateX(-50%)}
-
-  /* Timeline */
-  .tl{margin-left:4px;padding-left:20px}
-  .tl .it::before{left:-28px}
-  .badge{display:block;width:fit-content;margin:6px 0 0}
-  ul.ck{padding-left:16px}
-
-  /* Contact and footer */
-  #ci{text-align:center}
+  .flow div:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-22px;transform:translateX(-50%)}
+  .tl{border-left:0;margin:0;padding:0;gap:16px}
+  .tl .it{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .tl .it::before{position:static;display:block;margin:0 auto 10px}
+  .badge{display:block;width:fit-content;margin:8px auto 0}
   form .btn{justify-self:stretch;justify-content:center}
   footer .w{flex-direction:column;text-align:center;justify-content:center}
-
-  /* Menu */
-  .links .btn{justify-content:center;margin-top:8px}
 }
-@media(max-width:380px){
-  .hero h1{font-size:36px}
-  .photo{max-width:180px}
+@media(max-width:380px){.hero h1{font-size:36px}.photo{max-width:180px}}
+/* ===== Animations ===== */
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+main{overflow-x:clip}
+h2::after{content:"";display:block;width:56px;height:3px;margin-top:10px;border-radius:3px;background:linear-gradient(90deg,var(--p),var(--b));transition:transform .8s .2s;transform-origin:left}
+h2.rv::after{transform:scaleX(0)}h2.rv.in::after{transform:scaleX(1)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ty::after{content:"";display:inline-block;width:2px;height:1.1em;margin-left:3px;background:var(--b);vertical-align:text-bottom;animation:blink 1s steps(1) infinite}
+.ty.end::after{display:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.l{transform:translateX(-40px)}
+.rv.r{transform:translateX(40px)}
+.rv.z{transform:scale(.88)}
+.rv.in{opacity:1;transform:none}
+.card{position:relative}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;opacity:0;pointer-events:none;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(139,92,246,.24),transparent 70%)}
+.card:hover::before{opacity:1}
+.card:hover{box-shadow:0 12px 32px rgba(139,92,246,.16)}
+.sk span{transition:transform .2s,border-color .2s}.sk span:hover{transform:translateY(-3px);border-color:var(--b)}
+.btn,.soc a,.burger{position:relative;overflow:hidden}
+.btn.pri::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn.pri:hover::after{left:130%}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.35);transform:scale(0);animation:rip .65s ease-out forwards;pointer-events:none}
+.links a:not(.btn){position:relative}
+.links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:2px;width:100%;height:2px;background:var(--b);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.links a:not(.btn):hover::after,.links a.on:not(.btn)::after{transform:scaleX(1)}
+.soc a{transition:transform .2s,border-color .2s,color .2s}.soc a:hover{transform:translateY(-3px)}
+nav{transition:height .3s}
+header{transition:box-shadow .3s,background .3s}
+header.scrolled nav{height:56px}
+header.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.4);background:rgba(12,16,34,.95)}
+.photo{position:relative;isolation:isolate;overflow:visible;border:0}
+.photo img{border-radius:inherit}
+.photo::before{content:"";position:absolute;inset:-4px;border-radius:inherit;z-index:-1;background:conic-gradient(from var(--a),var(--p),var(--b),var(--p))}
+@media(max-width:900px){.links a:not(.btn)::after{display:none}}
+@media(max-width:700px){h2::after{margin-left:auto;margin-right:auto;transform-origin:center}}
+@media(prefers-reduced-motion:no-preference){
+  .hero>div:first-child>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero>div:first-child>*:nth-child(2){animation-delay:0.1s}
+  .hero>div:first-child>*:nth-child(3){animation-delay:0.2s}
+  .hero>div:first-child>*:nth-child(4){animation-delay:0.3s}
+  .hero>div:first-child>*:nth-child(5){animation-delay:0.4s}
+  .hero>div:first-child>*:nth-child(6){animation-delay:0.5s}
+  .hero>div:first-child>*:nth-child(7){animation-delay:0.6s}
+  .photo{animation:rise .9s .3s cubic-bezier(.2,.7,.2,1) both,float 6s 1.3s ease-in-out infinite}
+  .photo::before{animation:ang 5s linear infinite}
+  .chips .chip{animation:pop .55s cubic-bezier(.3,1.5,.5,1) both}
+  .chips .chip:nth-child(1){animation-delay:0.90s}
+  .chips .chip:nth-child(2){animation-delay:0.99s}
+  .chips .chip:nth-child(3){animation-delay:1.08s}
+  .chips .chip:nth-child(4){animation-delay:1.17s}
+  .chips .chip:nth-child(5){animation-delay:1.26s}
+  .role{background-size:200% 100%;animation:rise .8s .1s both,shimmer 6s 1s ease-in-out infinite alternate}
+  #home::before,#home::after{content:"";position:absolute;border-radius:50%;pointer-events:none;filter:blur(10px)}
+  #home::before{width:420px;height:420px;top:-100px;right:-80px;background:radial-gradient(circle,rgba(139,92,246,.28),transparent 70%);animation:orb 14s ease-in-out infinite alternate}
+  #home::after{width:340px;height:340px;bottom:-90px;left:-70px;background:radial-gradient(circle,rgba(56,189,248,.18),transparent 70%);animation:orb 18s ease-in-out infinite alternate-reverse}
+  .tl .it.cur::before{animation:pulse 2.2s infinite}
+  .big{animation:glow 5s ease-in-out infinite alternate}
+  .links.open a{animation:drop .35s both}
+  .links.open a:nth-child(2){animation-delay:0.04s}
+  .links.open a:nth-child(3){animation-delay:0.08s}
+  .links.open a:nth-child(4){animation-delay:0.12s}
+  .links.open a:nth-child(5){animation-delay:0.16s}
+  .links.open a:nth-child(6){animation-delay:0.20s}
+  .links.open a:nth-child(7){animation-delay:0.24s}
+  .links.open a:nth-child(8){animation-delay:0.28s}
 }
+@media(prefers-reduced-motion:reduce){.hero>div:first-child>*,.photo{animation:fade .8s both}.rv,.rv.l,.rv.r,.rv.z{transform:none}}
+@media(prefers-reduced-motion:no-preference) and (min-width:701px){.flow div:not(:last-child)::after{animation:nudge 1.8s ease-in-out infinite}}
+@media(prefers-reduced-motion:no-preference) and (max-width:700px){.flow div:not(:last-child)::after{animation:bob 1.4s ease-in-out infinite}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:none}}
+@keyframes drop{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes ang{to{--a:360deg}}
+@keyframes shimmer{to{background-position:100% 0}}
+@keyframes orb{to{transform:translate(-40px,50px) scale(1.15)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(56,189,248,.55)}70%,100%{box-shadow:0 0 0 10px rgba(56,189,248,0)}}
+@keyframes glow{to{box-shadow:0 0 44px rgba(139,92,246,.2)}}
+@keyframes nudge{50%{transform:translateY(-50%) translateX(5px)}}
+@keyframes bob{50%{transform:translateX(-50%) translateY(5px)}}
+@keyframes rip{to{transform:scale(1);opacity:0}}
 </style>
 </head>
 <body>
 <header><div class="w"><nav aria-label="Main">
 <a class="logo" href="#home">Salsabeela M S</a>
-<button class="burger" id="bg" aria-expanded="false" aria-controls="lk">Menu</button>
+<button class="burger" id="bg" aria-label="Toggle menu" aria-expanded="false" aria-controls="lk"><span></span><span></span><span></span></button>
 <div class="links" id="lk">
 <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
 <a class="btn pri dl" href="#" style="padding:8px 16px;color:#fff">Download Resume</a>
@@ -218,15 +273,13 @@ def approve_leave(request):
 <section id="experience" class="alt"><div class="w">
 <h2>Professional Journey</h2><p class="sub">Previous roles and training.</p>
 <div class="tl">
-<div class="it"><div class="meta">August 2025 - November 2026</div><h3 style="margin:2px 0">Junior Software Developer <span class="badge">Travidux Technologies</span></h3>
+<div class="it"><div class="meta">August 2025 – November 2026</div><h3 style="margin:2px 0">Junior Software Developer <span class="badge">Travidux Technologies</span></h3>
 <p style="color:var(--mu);margin:6px 0">Worked as part of a development team on an HRMS web and mobile application. Contributed to backend API development, application functionality and frontend integration.</p>
 <ul class="ck"><li>Developed and maintained backend APIs using Python and Django.</li><li>Implemented application features based on business requirements.</li><li>Worked on employee attendance and punch-related functionality.</li><li>Contributed to leave, overtime and duty management modules.</li><li>Implemented special duty and hourly on-duty features.</li><li>Worked on employee profile editing and employee information management.</li><li>Contributed to HR and team lead approval workflows.</li><li>Worked on report generation functionality.</li><li>Integrated backend API responses with Angular and Ionic Angular components.</li><li>Developed Python scripts for one-time backend operations.</li><li>Worked on scheduled Python scripts using crontab.</li></ul></div>
 <div class="it cur"><div class="meta">November 2024 – July 2025</div><h3 style="margin:2px 0">Python Full Stack Development Training <span class="badge">Quest Innovative Solutions</span></h3>
 <p style="color:var(--mu);margin:6px 0">Professional training in Python full stack development.</p></div>
-<div class="it"><div class="meta">July 2021- September 2021</div><h3 style="margin:2px 0">Junior PHP Developer Trainee <span class="badge">Hostcurator IT Solutions</span></h3>
-<p style="color:var(--mu);margin:6px 0">
-Gained hands-on experience in web development using PHP and Laravel, along with frontend technologies including HTML, CSS and JavaScript. Also worked with WordPress for website development and customization.
-</p>
+<div class="it"><div class="meta">July 2021 – September 2021</div><h3 style="margin:2px 0">Junior PHP Developer Trainee <span class="badge">Hostcurator IT Solutions</span></h3>
+<p style="color:var(--mu);margin:6px 0">Gained hands-on experience in web development using PHP and Laravel, along with frontend technologies including HTML, CSS and JavaScript. Also worked with WordPress for website development and customization.</p></div>
 </div></div></section>
 
 <section id="projects"><div class="w">
@@ -246,21 +299,11 @@ Gained hands-on experience in web development using PHP and Laravel, along with 
 <div class="card"><h3>Reports</h3><p>Backend functionality for report generation, data retrieval and processing.</p></div>
 <div class="card"><h3>Employee activities</h3><p>Birthdays, work anniversaries, employee pictures and monthly celebrations.</p></div></div>
 <div class="shots">
-  <div class="shot">
-    <img src="images/dashboard.png" alt="HRMS Dashboard Screenshot">
-    <p>Dashboard</p>
-  </div>
-
-  <div class="shot">
-    <img src="images/leave.png" alt="HRMS Leave Management Screenshot">
-    <p>Leave Management</p>
-  </div>
-
-  <div class="shot">
-    <img src="images/reports.png" alt="HRMS Reports Screenshot">
-    <p>Reports</p>
-  </div>
+<div class="shot"><img src="images/dashboard.png" alt="HRMS Dashboard Screenshot" loading="lazy"><p>Dashboard</p></div>
+<div class="shot"><img src="images/leave.png" alt="HRMS Leave Management Screenshot" loading="lazy"><p>Leave Management</p></div>
+<div class="shot"><img src="images/reports.png" alt="HRMS Reports Screenshot" loading="lazy"><p>Reports</p></div>
 </div>
+<p style="color:var(--mu);font-size:13.5px;margin-bottom:0">No confidential company information or source code is published here.</p>
 </div>
 
 <div class="big" style="margin-top:28px">
@@ -283,15 +326,9 @@ Gained hands-on experience in web development using PHP and Laravel, along with 
 
 <section id="education" class="alt"><div class="w">
 <h2>Education &amp; Professional Learning</h2><p class="sub">&nbsp;</p>
-
 <div class="tl">
-  <div class="it cur">
-    <div class="meta">2020</div>
-    <h3 style="margin:2px 0">Master of Computer Applications (MCA)</h3>
-    <p style="color:var(--mu);margin:0">MES AIMAT</p>
-  </div>
+<div class="it cur"><div class="meta">2020</div><h3 style="margin:2px 0">Master of Computer Applications (MCA)</h3><p style="color:var(--mu);margin:0">MES AIMAT</p></div>
 </div>
-
 <h2 style="margin-top:72px;font-size:30px">What I Bring to a Team</h2><p class="sub">&nbsp;</p>
 <div class="g g3">
 <div class="card"><h3>Quick Learning</h3><p>Able to understand new requirements and learn unfamiliar concepts.</p></div>
@@ -323,12 +360,12 @@ Gained hands-on experience in web development using PHP and Laravel, along with 
 <script>
 /* EDIT HERE: all personal details in one place */
 const CONFIG={
-  email:"sabeelamaleth@gmail.com",            // e.g. you@example.com
+  email:"sabeelamaleth@gmail.com",
   phone:"+918138072018",
-  linkedin:"https://www.linkedin.com/in/salsabeelams",         // full profile URL
-  github:"https://github.com/salsabeelams",           // full profile URL
-  resumeUrl:"resume.pdf",        // link to your resume PDF
-  photo:"images/profile.jpeg",            // image URL or data URI
+  linkedin:"https://www.linkedin.com/in/salsabeelams",
+  github:"https://github.com/salsabeelams",
+  resumeUrl:"resume.pdf",
+  photo:"images/profile.jpeg",
   formEndpoint:""      // e.g. a Formspree URL; leave empty to use a mailto fallback
 };
 const SKILLS={
@@ -365,6 +402,79 @@ f.addEventListener("submit",async e=>{e.preventDefault();
  else if(CONFIG.email){location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent(d.subject)}&body=${encodeURIComponent(d.message+"\n\n"+d.name+" ("+d.email+")")}`;s.style.color="#86efac";s.textContent="Opening your email app to send the message."}
  else{s.style.color="#fda4af";s.textContent="The form isn’t connected yet. Set formEndpoint or email in CONFIG."}
 });
+/* ===== Mobile interactivity ===== */
+(()=>{
+  const mq=matchMedia("(max-width:700px)"),calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const pg=document.createElement("div");pg.id="pg";
+  const up=document.createElement("button");up.id="up";up.setAttribute("aria-label","Back to top");up.textContent="↑";
+  document.body.append(pg,up);
+  up.onclick=()=>scrollTo({top:0,behavior:calm?"auto":"smooth"});
+  addEventListener("scroll",()=>{
+    const h=document.documentElement,max=h.scrollHeight-innerHeight;
+    pg.style.width=(max>0?scrollY/max*100:0)+"%";
+    up.classList.toggle("show",scrollY>600);
+  },{passive:true});
+  const links=[...document.querySelectorAll("#lk a[href^='#']:not(.btn)")];
+  const spy=new IntersectionObserver(es=>es.forEach(en=>{
+    if(en.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id));
+  }),{rootMargin:"-45% 0px -50% 0px"});
+  document.querySelectorAll("main section[id]").forEach(x=>spy.observe(x));
+  document.addEventListener("click",e=>{
+    if(!e.target.closest("header")){lk.classList.remove("open");bg.setAttribute("aria-expanded","false")}
+  });
+  if(!mq.matches)return;
+  document.querySelectorAll("ul.ck").forEach(ul=>{
+    const d=document.createElement("details"),sm=document.createElement("summary");
+    d.className="acc";sm.textContent="Key responsibilities";
+    ul.replaceWith(d);d.append(sm,ul);
+  });
+})();
+
+/* ===== Animations ===== */
+(()=>{
+  const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,mob=matchMedia("(max-width:700px)").matches;
+  // Typing effect on the hero headline
+  const h=document.querySelector(".head");
+  if(h){
+    const t=h.textContent.trim();
+    h.style.minHeight=h.offsetHeight+"px";
+    h.innerHTML='<span class="sr">'+t+'</span><span aria-hidden="true" class="ty"></span>';
+    const ty=h.querySelector(".ty");let i=0;
+    setTimeout(function k(){ty.textContent=t.slice(0,++i);if(i<t.length)setTimeout(k,42);else setTimeout(()=>ty.classList.add("end"),1400)},900);
+  }
+  // Header shrinks and gets a shadow after scrolling
+  const hd=document.querySelector("header");
+  const sc=()=>hd.classList.toggle("scrolled",scrollY>30);sc();
+  addEventListener("scroll",sc,{passive:true});
+  // Scroll reveal: cards slide in from alternating sides on phones, chips pop in
+  const count=new Map();
+  const io=new IntersectionObserver(es=>es.forEach(en=>{
+    if(!en.isIntersecting)return;
+    const el=en.target;io.unobserve(el);el.classList.add("in");
+    setTimeout(()=>{el.classList.remove("rv","in","l","r","z");el.style.transitionDelay=""},1600);
+  }),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+  document.querySelectorAll("main h2,.sub,.card,.flow div,.tl .it,.shot,.arch div,.sk span,form,#ci").forEach(el=>{
+    if(el.closest("#home"))return;
+    const p=el.parentElement,n=count.get(p)||0;count.set(p,n+1);
+    let v="";
+    if(el.matches(".sk span,.flow div,.arch div,.shot"))v="z";
+    else if(mob&&el.matches(".card,.tl .it"))v=n%2?"r":"l";
+    el.classList.add("rv");if(v)el.classList.add(v);
+    el.style.transitionDelay=Math.min(n*70,350)+"ms";io.observe(el);
+  });
+  // Tap and click ripple on buttons and icons
+  if(!calm)document.addEventListener("pointerdown",e=>{
+    const b=e.target.closest&&e.target.closest(".btn,.soc a,.burger");if(!b)return;
+    const r=b.getBoundingClientRect(),d=Math.max(r.width,r.height)*2,sp=document.createElement("span");
+    sp.className="ripple";sp.style.cssText="width:"+d+"px;height:"+d+"px;left:"+(e.clientX-r.left-d/2)+"px;top:"+(e.clientY-r.top-d/2)+"px";
+    b.append(sp);setTimeout(()=>sp.remove(),700);
+  },{passive:true});
+  // Cursor spotlight on cards (desktop)
+  document.addEventListener("pointermove",e=>{
+    const c=e.target.closest&&e.target.closest(".card");
+    if(c){const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")}
+  },{passive:true});
+})();
 </script>
 </body>
 </html>
