@@ -134,15 +134,17 @@ def approve_leave(request):
 </div></section>
 
 <section id="experience" class="alt"><div class="w">
-<h2>Professional Journey</h2><p class="sub">Previous roles and training, most recent first.</p>
+<h2>Professional Journey</h2><p class="sub">Previous roles and training.</p>
 <div class="tl">
-<div class="it"><div class="meta">Previous role &middot; [Add dates]</div><h3 style="margin:2px 0">Junior Software Developer <span class="badge">Travidux Technologies</span></h3>
+<div class="it"><div class="meta">August 2025 - November 2026</div><h3 style="margin:2px 0">Junior Software Developer <span class="badge">Travidux Technologies</span></h3>
 <p style="color:var(--mu);margin:6px 0">Worked as part of a development team on an HRMS web and mobile application. Contributed to backend API development, application functionality and frontend integration.</p>
 <ul class="ck"><li>Developed and maintained backend APIs using Python and Django.</li><li>Implemented application features based on business requirements.</li><li>Worked on employee attendance and punch-related functionality.</li><li>Contributed to leave, overtime and duty management modules.</li><li>Implemented special duty and hourly on-duty features.</li><li>Worked on employee profile editing and employee information management.</li><li>Contributed to HR and team lead approval workflows.</li><li>Worked on report generation functionality.</li><li>Integrated backend API responses with Angular and Ionic Angular components.</li><li>Developed Python scripts for one-time backend operations.</li><li>Worked on scheduled Python scripts using crontab.</li></ul></div>
 <div class="it cur"><div class="meta">November 2024 – July 2025</div><h3 style="margin:2px 0">Python Full Stack Development Training <span class="badge">Quest Innovative Solutions</span></h3>
 <p style="color:var(--mu);margin:6px 0">Professional training in Python full stack development.</p></div>
-<div class="it"><div class="meta">[Add dates]</div><h3 style="margin:2px 0">Junior PHP Developer Trainee <span class="badge">[Add company]</span></h3>
-<p style="color:var(--mu);margin:6px 0">Started my software development career with practical exposure to PHP development, programming fundamentals and web application concepts.</p></div>
+<div class="it"><div class="meta">July 2021- September 2021</div><h3 style="margin:2px 0">Junior PHP Developer Trainee <span class="badge">Hostcurator IT Solutions</span></h3>
+<p style="color:var(--mu);margin:6px 0">
+Gained hands-on experience in web development using PHP and Laravel, along with frontend technologies including HTML, CSS and JavaScript. Also worked with WordPress for website development and customization.
+</p>
 </div></div></section>
 
 <section id="projects"><div class="w">
@@ -162,7 +164,6 @@ def approve_leave(request):
 <div class="card"><h3>Reports</h3><p>Backend functionality for report generation, data retrieval and processing.</p></div>
 <div class="card"><h3>Employee activities</h3><p>Birthdays, work anniversaries, employee pictures and monthly celebrations.</p></div></div>
 <div class="shots"><div>Screenshot placeholder<br>Dashboard</div><div>Screenshot placeholder<br>Attendance</div><div>Screenshot placeholder<br>Leave approval</div></div>
-<p style="color:var(--mu);font-size:13.5px;margin-bottom:0">No confidential company information or source code is published here.</p>
 </div>
 
 <div class="big" style="margin-top:28px">
@@ -185,10 +186,15 @@ def approve_leave(request):
 
 <section id="education" class="alt"><div class="w">
 <h2>Education &amp; Professional Learning</h2><p class="sub">&nbsp;</p>
+
 <div class="tl">
-<div class="it cur"><div class="meta">November 2024 – July 2025</div><h3 style="margin:2px 0">Python Full Stack Development</h3><p style="color:var(--mu);margin:0">Quest Innovative Solutions</p></div>
-<div class="it"><div class="meta">2020</div><h3 style="margin:2px 0">Master of Computer Applications (MCA)</h3></div>
+  <div class="it cur">
+    <div class="meta">2020</div>
+    <h3 style="margin:2px 0">Master of Computer Applications (MCA)</h3>
+    <p style="color:var(--mu);margin:0">MES AIMAT</p>
+  </div>
 </div>
+
 <h2 style="margin-top:72px;font-size:30px">What I Bring to a Team</h2><p class="sub">&nbsp;</p>
 <div class="g g3">
 <div class="card"><h3>Quick Learning</h3><p>Able to understand new requirements and learn unfamiliar concepts.</p></div>
@@ -222,10 +228,10 @@ def approve_leave(request):
 const CONFIG={
   email:"sabeelamaleth@gmail.com",            // e.g. you@example.com
   phone:"+918138072018",
-  linkedin:"",         // full profile URL
-  github:"",           // full profile URL
-  resumeUrl:"",        // link to your resume PDF
-  photo:"",            // image URL or data URI
+  linkedin:"https://www.linkedin.com/in/salsabeelams",         // full profile URL
+  github:"https://github.com/salsabeelams",           // full profile URL
+  resumeUrl:"resume.pdf",        // link to your resume PDF
+  photo:"images/profile.jpeg",            // image URL or data URI
   formEndpoint:""      // e.g. a Formspree URL; leave empty to use a mailto fallback
 };
 const SKILLS={
@@ -245,7 +251,7 @@ document.querySelectorAll("[data-k]").forEach(a=>{const u=urls[a.dataset.k];if(u
 function alert_(m){const s=document.getElementById("fs");s.textContent=m;s.style.color="var(--mu)"}
 document.querySelectorAll(".dl").forEach(a=>{if(CONFIG.resumeUrl){a.href=CONFIG.resumeUrl;a.setAttribute("download","")}else a.addEventListener("click",e=>{e.preventDefault();location.hash="contact";alert_("Resume file not set yet. Add resumeUrl in CONFIG.")})});
 if(CONFIG.photo){document.getElementById("ph").innerHTML=`<img src="${CONFIG.photo}" alt="Salsabeela M S" loading="lazy">`}
-document.getElementById("ci").innerHTML=`<b>Email:</b> ${CONFIG.email||"[Add actual email]"}<br><b>Phone:</b> ${CONFIG.phone||"[Add actual phone number]"}<br><b>LinkedIn:</b> ${CONFIG.linkedin||"[Add profile URL]"}<br><b>GitHub:</b> ${CONFIG.github||"[Add profile URL]"}<br><b>Location preference:</b> UAE / Dubai and international opportunities`;
+document.getElementById("ci").innerHTML=`<b>Email:</b> ${CONFIG.email||"[Add actual email]"}<br><b>Phone:</b> ${CONFIG.phone||"[Add actual phone number]"}<br><b>LinkedIn:</b> ${CONFIG.linkedin||"[Add profile URL]"}<br><b>GitHub:</b> ${CONFIG.github||"[Add profile URL]"}`;
 const bg=document.getElementById("bg"),lk=document.getElementById("lk");
 bg.onclick=()=>{const o=lk.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
 lk.addEventListener("click",e=>{if(e.target.tagName==="A"){lk.classList.remove("open");bg.setAttribute("aria-expanded","false")}});
