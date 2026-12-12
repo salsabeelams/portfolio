@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Salsabeela M S | Software Developer</title>
+<meta name="claude:search" content="Personal portfolio website of Salsabeela M S, a software developer working with Python, Django, Angular and Ionic Angular. Visitors read about her experience, an HRMS project case study, a punch-out reminder feature, skills, education and a contact form. Dark navy design with purple and blue accents.">
+<meta name="description" content="Salsabeela M S, Software Developer: web and mobile applications, Django backend, REST APIs and Python automation. Open to opportunities in UAE and internationally.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+:root{--bg:#0c1022;--bg2:#121835;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.1);--tx:#e8eaf6;--mu:#9aa3c7;--p:#8b5cf6;--b:#38bdf8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.7 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:88px 0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 8px;font-weight:800;letter-spacing:-.02em}
+.sub{color:var(--mu);margin:0 0 36px;max-width:62ch}
+.g{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;backdrop-filter:blur(6px);transition:border-color .2s,transform .2s}
+.card:hover{border-color:rgba(139,92,246,.6);transform:translateY(-2px)}
+.card h3{margin:0 0 6px;font-size:17px}.card p{margin:0;color:var(--mu);font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;border:1px solid var(--line);cursor:pointer;font:inherit;font-weight:700;color:var(--tx);background:transparent}
+.btn.pri{background:linear-gradient(120deg,var(--p),#4f7cf7);border-color:transparent}
+.btn:hover{filter:brightness(1.15)}
+header{position:fixed;top:0;left:0;right:0;z-index:20;padding-top:env(safe-area-inset-top,0px);background:rgba(12,16,34,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-weight:800;letter-spacing:-.02em}
+.links{display:flex;gap:22px;align-items:center;font-size:14.5px;font-weight:500;color:var(--mu)}
+.links a:hover{color:var(--tx)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:8px 12px;font:inherit}
+@media(max-width:900px){.burger{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg2);padding:10px 22px 18px}.links.open{display:flex}.links a{padding:11px 0}}
+#home{min-height:100vh;display:flex;align-items:center;padding-top:110px;position:relative;overflow:hidden;background:radial-gradient(700px 400px at 85% 20%,rgba(139,92,246,.22),transparent),radial-gradient(600px 400px at 10% 90%,rgba(56,189,248,.12),transparent)}
+.bgcode{position:absolute;inset:0;font:12px/1.9 ui-monospace,Menlo,monospace;color:rgba(154,163,199,.12);white-space:pre;overflow:hidden;pointer-events:none;padding:90px 22px;animation:drift 40s linear infinite alternate}
+@keyframes drift{to{transform:translateY(-60px)}}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;position:relative}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(40px,7vw,72px);line-height:1.05;letter-spacing:-.035em;margin:0 0 10px;font-weight:800}
+.role{font-size:clamp(18px,2.4vw,24px);font-weight:700;background:linear-gradient(120deg,var(--p),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;margin:0 0 6px}
+.head{font-size:19px;color:var(--tx);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.chip{padding:5px 12px;border:1px solid var(--line);border-radius:99px;font-size:13.5px;color:var(--mu);background:var(--card)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.soc a{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;color:var(--mu)}
+.soc a:hover{color:var(--tx);border-color:var(--b)}
+.photo{aspect-ratio:4/5;border-radius:22px;border:1px dashed rgba(255,255,255,.25);display:grid;place-items:center;text-align:center;color:var(--mu);font-size:14px;background:linear-gradient(160deg,rgba(139,92,246,.2),rgba(56,189,248,.08));max-width:340px;margin-left:auto;width:100%;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.alt{background:var(--bg2)}
+.tl{border-left:2px solid var(--line);margin-left:8px;padding-left:26px;display:grid;gap:22px}
+.tl .it{position:relative}.tl .it::before{content:"";position:absolute;left:-34px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--p)}
+.tl .it.cur::before{border-color:var(--b)}
+.meta{color:var(--b);font-size:14px;font-weight:700}
+ul.ck{margin:10px 0 0;padding-left:18px;color:var(--mu);font-size:15px}ul.ck li{margin:3px 0}
+.badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mu);margin-left:8px;vertical-align:middle}
+.sk{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.sk span{display:flex;align-items:center;gap:9px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:14px;background:rgba(255,255,255,.03)}
+.sk i{font-style:normal;font-weight:800;font-size:11px;width:26px;height:26px;border-radius:7px;display:grid;place-items:center;background:linear-gradient(135deg,var(--p),#4f7cf7)}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin:24px 0}
+.flow div{flex:1 1 130px;text-align:center;padding:14px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:14.5px;font-weight:700;position:relative}
+.flow div:not(:last-child)::after{content:"›";position:absolute;right:-10px;top:50%;transform:translateY(-50%);color:var(--b);font-size:22px;z-index:2}
+@media(max-width:700px){.flow div:not(:last-child)::after{content:none}}
+.arch{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin:14px 0 4px}
+.arch div{padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:14px}.arch b{display:block;color:var(--b)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:20px}
+.shots div{aspect-ratio:16/10;border:1px dashed rgba(255,255,255,.22);border-radius:12px;display:grid;place-items:center;color:var(--mu);font-size:13px;text-align:center;padding:8px}
+.big{padding:34px;border-radius:20px;border:1px solid rgba(139,92,246,.45);background:linear-gradient(150deg,rgba(139,92,246,.14),rgba(56,189,248,.05))}
+form{display:grid;gap:14px}
+label{font-size:14px;font-weight:700;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--tx)}
+.err{color:#fda4af;font-size:13px;font-weight:500;min-height:1em}
+#fs{font-size:14.5px;min-height:1.4em}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mu);font-size:14.5px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+@media(prefers-reduced-motion:reduce){.bgcode{animation:none}html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="w"><nav aria-label="Main">
+<a class="logo" href="#home">Salsabeela M S</a>
+<button class="burger" id="bg" aria-expanded="false" aria-controls="lk">Menu</button>
+<div class="links" id="lk">
+<a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+<a class="btn pri dl" href="#" style="padding:8px 16px;color:#fff">Download Resume</a>
+</div></nav></div></header>
+
+<main>
+<section id="home"><div class="bgcode" aria-hidden="true">def punch_out(employee):
+    if reminders_enabled(employee):
+        schedule(minutes=3)
+class AttendanceViewSet(ModelViewSet):
+    permission_classes = [IsAuthenticated]
+# crontab: scheduled script
+0 6 * * *  python manage.py run_task
+SELECT * FROM leave_requests WHERE status = 'pending';
+this.api.get('/attendance').subscribe()
+def approve_leave(request):
+    return Response(status=200)
+</div>
+<div class="w hero"><div>
+<h1>Hi, I’m Salsabeela.</h1>
+<p class="role">Software Developer</p>
+<p class="head">Building Digital Experiences Through Code.</p>
+<p style="color:var(--mu);max-width:56ch">I’m a Software Developer with practical experience in building web and mobile applications, developing backend functionality and integrating APIs.</p>
+<p style="color:var(--mu);max-width:56ch">I enjoy transforming requirements into working solutions, exploring new technologies and continuously improving my development skills.</p>
+<div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">Angular</span><span class="chip">Ionic Angular</span><span class="chip">SQL</span></div>
+<div class="row"><a class="btn pri" href="#projects">Explore My Work</a><a class="btn dl" href="#">Download Resume</a>
+<span class="row soc"><a href="#" data-k="linkedin" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a>
+<a href="#" data-k="github" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.7.4-1.1.6-1.3-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.3-.4-1.300.1-2.700 0 0 .8-.3 2.700 1a9.400 9.400 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .5 1.400.2 2.400.1 2.700.6.7 1 1.600 1 2.700 0 3.900-2.400 4.700-4.600 5 .4.3.7.9.7 1.800v2.700c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+<a href="#" data-k="email" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></span></div>
+</div>
+<div class="photo" id="ph"><span>Professional photo<br>(set <code>CONFIG.photo</code>)</span></div>
+</div></section>
+
+<section id="about" class="alt"><div class="w">
+<h2>About Me</h2><p class="sub">More Than Just Writing Code.</p>
+<div class="g g2" style="align-items:start"><div style="color:var(--mu)">
+<p style="margin-top:0">I’m an MCA graduate with a background in software development and practical experience working on web and mobile applications.</p>
+<p>I started my professional journey as a Junior PHP Developer Trainee and later expanded my technical knowledge through Python Full Stack Development.</p>
+<p>In my previous role as a Junior Software Developer at Travidux Technologies, I contributed to the development and maintenance of an HRMS application built using Python, Django, Angular and Ionic Angular.</p>
+<p>My work involved developing backend APIs, implementing application features, handling business logic and integrating functionality with frontend applications. I have also worked on Python scripts for one-time backend operations and scheduled tasks.</p>
+<p>I enjoy learning new technologies, understanding how applications work and finding practical solutions to development challenges. I’m currently looking for opportunities where I can contribute my skills, take on new responsibilities and grow as a software developer.</p></div>
+<div class="g" style="grid-template-columns:1fr 1fr">
+<div class="card"><h3>MCA Graduate</h3></div><div class="card"><h3>Software Development Experience</h3></div><div class="card"><h3>Web &amp; Mobile Applications</h3></div><div class="card"><h3>Backend &amp; API Development</h3></div></div></div>
+</div></section>
+
+<section id="skills"><div class="w">
+<h2>Technical Skills</h2><p class="sub">Technologies I have worked with, grouped by area.</p>
+<div class="g g2" id="skg"></div>
+</div></section>
+
+<section id="experience" class="alt"><div class="w">
+<h2>Professional Journey</h2><p class="sub">Previous roles and training, most recent first.</p>
+<div class="tl">
+<div class="it"><div class="meta">Previous role &middot; [Add dates]</div><h3 style="margin:2px 0">Junior Software Developer <span class="badge">Travidux Technologies</span></h3>
+<p style="color:var(--mu);margin:6px 0">Worked as part of a development team on an HRMS web and mobile application. Contributed to backend API development, application functionality and frontend integration.</p>
+<ul class="ck"><li>Developed and maintained backend APIs using Python and Django.</li><li>Implemented application features based on business requirements.</li><li>Worked on employee attendance and punch-related functionality.</li><li>Contributed to leave, overtime and duty management modules.</li><li>Implemented special duty and hourly on-duty features.</li><li>Worked on employee profile editing and employee information management.</li><li>Contributed to HR and team lead approval workflows.</li><li>Worked on report generation functionality.</li><li>Integrated backend API responses with Angular and Ionic Angular components.</li><li>Developed Python scripts for one-time backend operations.</li><li>Worked on scheduled Python scripts using crontab.</li></ul></div>
+<div class="it cur"><div class="meta">November 2024 – July 2025</div><h3 style="margin:2px 0">Python Full Stack Development Training <span class="badge">Quest Innovative Solutions</span></h3>
+<p style="color:var(--mu);margin:6px 0">Professional training in Python full stack development.</p></div>
+<div class="it"><div class="meta">[Add dates]</div><h3 style="margin:2px 0">Junior PHP Developer Trainee <span class="badge">[Add company]</span></h3>
+<p style="color:var(--mu);margin:6px 0">Started my software development career with practical exposure to PHP development, programming fundamentals and web application concepts.</p></div>
+</div></div></section>
+
+<section id="projects"><div class="w">
+<h2>Featured Project</h2><p class="sub">Human Resource Management System (HRMS) &middot; Web Application, Mobile Application, Enterprise Software</p>
+<div class="big">
+<p style="margin-top:0">A web and mobile-based Human Resource Management System designed to manage employee information, attendance, leave requests, duty management, approval workflows and payroll-related activities.</p>
+<div class="sk" id="stack"></div>
+<h3 style="margin:28px 0 4px">Architecture</h3>
+<div class="arch"><div><b>Backend</b>Python and Django</div><div><b>Web application</b>Angular</div><div><b>Mobile application</b>Ionic Angular</div><div><b>Authentication</b>JWT</div><div><b>Database</b>Relational, with separate database configurations per client company</div></div>
+<p style="color:var(--mu);font-size:15px">Multi-client setup: the application used separate domains and databases for individual client companies. The same codebase was customized to each client’s requirements.</p>
+<div class="flow"><div>Angular / Ionic app</div><div>JWT-authenticated request</div><div>Django REST API</div><div>Client database</div></div>
+<h3 style="margin:28px 0 12px">My contributions</h3>
+<div class="g g3">
+<div class="card"><h3>Employee management</h3><p>Profile editing, employee information and employee picture management.</p></div>
+<div class="card"><h3>Attendance</h3><p>Attendance backend APIs, punch-in and punch-out, attendance status handling.</p></div>
+<div class="card"><h3>Leave &amp; duty</h3><p>Leave management, special duty requests, hourly on-duty, overtime features, team lead and HR approvals.</p></div>
+<div class="card"><h3>Reports</h3><p>Backend functionality for report generation, data retrieval and processing.</p></div>
+<div class="card"><h3>Employee activities</h3><p>Birthdays, work anniversaries, employee pictures and monthly celebrations.</p></div></div>
+<div class="shots"><div>Screenshot placeholder<br>Dashboard</div><div>Screenshot placeholder<br>Attendance</div><div>Screenshot placeholder<br>Leave approval</div></div>
+<p style="color:var(--mu);font-size:13.5px;margin-bottom:0">No confidential company information or source code is published here.</p>
+</div>
+
+<div class="big" style="margin-top:28px">
+<h2 style="font-size:28px">Smart Punch-Out Reminder</h2><p class="sub" style="margin-bottom:12px">Helping Employees Remember Their Daily Punch-Out.</p>
+<p style="color:var(--mu);margin-top:0">I worked on a reminder feature designed to help employees avoid forgetting their punch-out activity.</p>
+<div class="flow"><div>Employee punch-out</div><div>Three-minute delay</div><div>Reminder notification</div><div>Employee action</div><div>Snooze / turn off</div><div>Reminder management</div></div>
+<div class="g g3">
+<div class="card"><h3>Timed trigger</h3><p>A reminder fires three minutes after an employee punches out.</p></div>
+<div class="card"><h3>Snooze</h3><p>Snooze for 3, 5, 10 or 30 minutes, and longer intervals up to one hour.</p></div>
+<div class="card"><h3>Turn off</h3><p>Employees can turn reminders off.</p></div>
+<div class="card"><h3>Push notifications</h3><p>Alerts reach employees even when the mobile app is in the background or closed.</p></div>
+<div class="card"><h3>In-app modal</h3><p>If a notification was missed or cleared, reopening the app shows relevant reminder options.</p></div>
+<div class="card"><h3>State check</h3><p>The app checks punch-out status and reminder settings before showing the available actions.</p></div></div></div>
+
+<h2 style="margin-top:72px;font-size:30px">Behind the Application: Backend &amp; Automation</h2>
+<p class="sub">I have practical experience working on backend operations and Python scripts that support application functionality and automate repetitive tasks.</p>
+<div class="flow"><div>Angular / Ionic frontend</div><div>Django APIs and business logic</div><div>Database</div><div>Python scripts &amp; crontab</div></div>
+<div class="sk"><span>Django backend development</span><span>API development</span><span>One-time Python scripts</span><span>Scheduled scripts using crontab</span><span>Backend data processing</span><span>Business logic implementation</span><span>Frontend and backend integration</span><span>Application maintenance</span></div>
+</div></section>
+
+<section id="education" class="alt"><div class="w">
+<h2>Education &amp; Professional Learning</h2><p class="sub">&nbsp;</p>
+<div class="tl">
+<div class="it cur"><div class="meta">November 2024 – July 2025</div><h3 style="margin:2px 0">Python Full Stack Development</h3><p style="color:var(--mu);margin:0">Quest Innovative Solutions</p></div>
+<div class="it"><div class="meta">2020</div><h3 style="margin:2px 0">Master of Computer Applications (MCA)</h3></div>
+</div>
+<h2 style="margin-top:72px;font-size:30px">What I Bring to a Team</h2><p class="sub">&nbsp;</p>
+<div class="g g3">
+<div class="card"><h3>Quick Learning</h3><p>Able to understand new requirements and learn unfamiliar concepts.</p></div>
+<div class="card"><h3>Adaptability</h3><p>Comfortable adjusting to changing requirements and project needs.</p></div>
+<div class="card"><h3>Responsibility</h3><p>Focused on completing assigned work properly.</p></div>
+<div class="card"><h3>Problem Solving</h3><p>Interested in understanding the issue before implementing a solution.</p></div>
+<div class="card"><h3>Team Collaboration</h3><p>Comfortable working with team members and coordinating tasks.</p></div>
+<div class="card"><h3>Continuous Improvement</h3><p>Interested in learning new technologies and improving development practices.</p></div></div>
+</div></section>
+
+<section id="contact"><div class="w">
+<h2>Have an Opportunity or Project in Mind?</h2>
+<p class="sub">I’m open to software development opportunities and professional collaborations. Feel free to reach out if you’d like to discuss a role, project or development opportunity.</p>
+<div class="g g2" style="align-items:start">
+<div class="card" id="ci" style="line-height:2"></div>
+<form id="f" novalidate>
+<label>Full Name<input name="name" autocomplete="name" required><span class="err"></span></label>
+<label>Email Address<input name="email" type="email" autocomplete="email" required><span class="err"></span></label>
+<label>Subject<input name="subject" required><span class="err"></span></label>
+<label>Message<textarea name="message" rows="5" required></textarea><span class="err"></span></label>
+<button class="btn pri" type="submit" style="justify-self:start">Send Message</button><div id="fs" role="status"></div>
+</form></div>
+</div></section>
+</main>
+
+<footer><div class="w"><div>Salsabeela M S | Software Developer<br>Designed with passion and built with code.</div>
+<div>&copy; <span id="yr"></span> Salsabeela M S &middot; <a href="#" data-k="linkedin">LinkedIn</a> &middot; <a href="#" data-k="github">GitHub</a> &middot; <a href="#" data-k="email">Email</a></div></div></footer>
+
+<script>
+/* EDIT HERE: all personal details in one place */
+const CONFIG={
+  email:"sabeelamaleth@gmail.com",            // e.g. you@example.com
+  phone:"+918138072018",
+  linkedin:"",         // full profile URL
+  github:"",           // full profile URL
+  resumeUrl:"",        // link to your resume PDF
+  photo:"",            // image URL or data URI
+  formEndpoint:""      // e.g. a Formspree URL; leave empty to use a mailto fallback
+};
+const SKILLS={
+ "Programming languages":["Python","PHP","JavaScript","SQL"],
+ "Backend development":["Django","REST API Development","JWT Authentication","Backend Business Logic","Python Automation Scripts"],
+ "Frontend development":["Angular","Ionic Angular","HTML5","CSS3","JavaScript"],
+ "Database":["SQL","Relational Database Concepts","Database Operations"],
+ "Tools & development":["Cron Jobs","Linux Basics","AI-Assisted Development Tools"]
+};
+const ini=s=>s.replace(/[^A-Za-z0-9 ]/g,"").split(" ").map(w=>w[0]).join("").slice(0,2).toUpperCase();
+const chipHtml=a=>a.map(s=>`<span><i>${ini(s)}</i>${s}</span>`).join("");
+document.getElementById("skg").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<div class="card"><h3>${k}</h3><div class="sk">${chipHtml(v)}</div></div>`).join("");
+document.getElementById("stack").innerHTML=chipHtml(["Python","Django","Angular","Ionic Angular","JWT Authentication","SQL Database"]);
+document.getElementById("yr").textContent=new Date().getFullYear();
+const urls={linkedin:CONFIG.linkedin,github:CONFIG.github,email:CONFIG.email&&"mailto:"+CONFIG.email};
+document.querySelectorAll("[data-k]").forEach(a=>{const u=urls[a.dataset.k];if(u){a.href=u;if(u.startsWith("http")){a.target="_blank";a.rel="noopener"}}else{a.addEventListener("click",e=>{e.preventDefault();alert_(a.dataset.k+" link not set yet. Add it in CONFIG.")});}});
+function alert_(m){const s=document.getElementById("fs");s.textContent=m;s.style.color="var(--mu)"}
+document.querySelectorAll(".dl").forEach(a=>{if(CONFIG.resumeUrl){a.href=CONFIG.resumeUrl;a.setAttribute("download","")}else a.addEventListener("click",e=>{e.preventDefault();location.hash="contact";alert_("Resume file not set yet. Add resumeUrl in CONFIG.")})});
+if(CONFIG.photo){document.getElementById("ph").innerHTML=`<img src="${CONFIG.photo}" alt="Salsabeela M S" loading="lazy">`}
+document.getElementById("ci").innerHTML=`<b>Email:</b> ${CONFIG.email||"[Add actual email]"}<br><b>Phone:</b> ${CONFIG.phone||"[Add actual phone number]"}<br><b>LinkedIn:</b> ${CONFIG.linkedin||"[Add profile URL]"}<br><b>GitHub:</b> ${CONFIG.github||"[Add profile URL]"}<br><b>Location preference:</b> UAE / Dubai and international opportunities`;
+const bg=document.getElementById("bg"),lk=document.getElementById("lk");
+bg.onclick=()=>{const o=lk.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
+lk.addEventListener("click",e=>{if(e.target.tagName==="A"){lk.classList.remove("open");bg.setAttribute("aria-expanded","false")}});
+const f=document.getElementById("f");
+f.addEventListener("submit",async e=>{e.preventDefault();
+ let ok=true;const d=Object.fromEntries(new FormData(f));
+ f.querySelectorAll("label").forEach(l=>{const i=l.querySelector("input,textarea"),er=l.querySelector(".err");let m="";
+  if(!i.value.trim())m="Enter your "+l.firstChild.textContent.toLowerCase()+".";
+  else if(i.type==="email"&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(i.value))m="Enter a valid email address.";
+  er.textContent=m;if(m)ok=false});
+ const s=document.getElementById("fs");
+ if(!ok){s.style.color="#fda4af";s.textContent="Fix the highlighted fields and send again.";return}
+ if(CONFIG.formEndpoint){try{const r=await fetch(CONFIG.formEndpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)});if(!r.ok)throw 0;s.style.color="#86efac";s.textContent="Message sent. Thank you, I’ll reply soon.";f.reset()}catch(x){s.style.color="#fda4af";s.textContent="Message not sent. Try again or email me directly."}}
+ else if(CONFIG.email){location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent(d.subject)}&body=${encodeURIComponent(d.message+"\n\n"+d.name+" ("+d.email+")")}`;s.style.color="#86efac";s.textContent="Opening your email app to send the message."}
+ else{s.style.color="#fda4af";s.textContent="The form isn’t connected yet. Set formEndpoint or email in CONFIG."}
+});
+</script>
+</body>
+</html>
